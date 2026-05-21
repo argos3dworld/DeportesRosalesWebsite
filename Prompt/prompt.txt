@@ -1,0 +1,22 @@
+Actúa como un desarrollador Frontend experto y rediseña/crea una Landing Page de una sola página (Single Page) usando React, Tailwind CSS, framer-motion y lucide-react para los íconos. 
+
+El emprendimiento se llama "Deportes Rosales", una tienda de artículos deportivos que busca transmitir una imagen oficial, confiable y profesional.
+
+REQUISITOS DE DISEÑO Y UI/UX:
+- Estilo: Simple, limpio, elegante y deportivo. No la hagas ver sobrecargada.
+- Paleta de colores: Fondo predominantemente blanco, textos oscuros (slate-800 o slate-900), y uso de un "rojo competitivo" (ej. bg-red-600 o similar) como color principal de acento para botones y detalles.
+- Tipografía y Espaciado: Usa tipografías modernas (sans-serif), mucho espacio en blanco (whitespace), bordes suaves y sombras sutiles.
+- Responsive: 100% adaptable a móviles. Header sticky y scroll suave.
+
+ESTRUCTURA DE SECCIONES (en este orden):
+1. Header: Logo/Nombre a la izquierda ("Deportes Rosales"). Enlaces a "Nosotros", "Productos", "Ubicación" y un botón destacado que diga "Hablar por WhatsApp".
+2. Hero Section: Impactante, con un fondo claro o una imagen oscurecida. Un título fuerte como "Tu rendimiento al siguiente nivel". Un subtítulo que indique claramente la propuesta de valor. Un botón principal "Ver Catálogo" y otro "Contáctanos".
+3. Sobre Nosotros / Horarios: Diseño premium donde se destaque claramente el siguiente texto: "Atendemos todos los Sábados, Domingos y Festivos en el Persa Los Morros, Comuna de El Bosque". Agrega íconos relevantes (calendario, mapa).
+4. Catálogo (Carrusel): Una sección que diga "Nuestros Productos". Crea un carrusel moderno (o grid horizontal con scroll) que muestre imágenes grandes y elegantes de artículos deportivos. Por ahora, las tarjetas solo deben mostrar la imagen y un diseño premium en el hover. No incluyas nombres de productos ni precios.
+5. Redes Sociales y Ubicación: Una sección muy limpia que dirija a sus otras redes sociales (Instagram, Facebook) y que refuerce la ubicación física.
+6. Footer: Limpio, minimalista, con los derechos reservados de "Deportes Rosales".
+
+FUNCIONALIDAD CLAVE:
+- Incluye un botón flotante permanente (o muy destacado) de WhatsApp en la esquina inferior derecha.
+- Toda la estructura debe apuntar a la conversión: que el cliente apriete el botón de WhatsApp.
+- Entrégame el código en un único archivo (ej. App.jsx) estructurado en componentes funcionales limpios, usando animaciones de scroll con framer-motion.
